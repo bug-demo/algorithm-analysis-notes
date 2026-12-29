@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 494" width="1040" height="494" role="img" aria-labelledby="title desc" font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title id="title">二维最近点对  /  只检查可能跨界的点</title><desc id="desc">右半内部点距至少为 d。每个小格的对角线为 5d/6，因此每格至多容纳一个右点。</desc>
+<rect x="0" y="0" width="1040" height="494" rx="18" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<rect x="30" y="28" width="7" height="30" rx="3" fill="#006d67" stroke="none" stroke-width="1.5"/>
+<text x="53" y="51.5" text-anchor="start" font-size="27" font-weight="700" fill="#132f46">二维最近点对  /  只检查可能跨界的点</text>
+<text x="1006" y="48.6" text-anchor="end" font-size="19" font-weight="700" fill="#006d67">CH 03</text>
+<path d="M32.00 78.00 L1008.00 78.00" stroke="#c4d3df" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<rect x="26" y="431" width="988" height="46" rx="9" fill="#e7eff5" stroke="none" stroke-width="1.5"/>
+<text x="520" y="461.4" text-anchor="middle" font-size="21" font-weight="550" fill="#132f46">右半内部点距至少为 d。每个小格的对角线为 5d/6，因此每格至多容纳一个右点。</text>
+<rect x="154" y="119" width="126" height="258" rx="0" fill="#e2ebfe" stroke="none" stroke-width="1.5"/>
+<rect x="280" y="119" width="126" height="258" rx="0" fill="#d2f2e9" stroke="none" stroke-width="1.5"/>
+<path d="M154.00 111.00 L154.00 382.00" stroke="#456177" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5" fill="none"/>
+<path d="M280.00 111.00 L280.00 382.00" stroke="#456177" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M406.00 111.00 L406.00 382.00" stroke="#456177" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5" fill="none"/>
+<text x="154" y="408.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">m − d</text>
+<text x="280" y="408.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">m</text>
+<text x="406" y="408.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">m + d</text>
+<circle cx="61.0" cy="159.0" r="6.5" fill="#456177" stroke="none" stroke-width="2"/>
+<circle cx="71.0" cy="308.0" r="6.5" fill="#456177" stroke="none" stroke-width="2"/>
+<circle cx="214.0" cy="355.0" r="6.5" fill="#456177" stroke="none" stroke-width="2"/>
+<circle cx="483.0" cy="282.0" r="6.5" fill="#456177" stroke="none" stroke-width="2"/>
+<circle cx="457.0" cy="143.0" r="6.5" fill="#456177" stroke="none" stroke-width="2"/>
+<circle cx="389.0" cy="370.0" r="6.5" fill="#456177" stroke="none" stroke-width="2"/>
+<circle cx="245.0" cy="222.0" r="9" fill="#3056a1" stroke="none" stroke-width="2"/>
+<text x="226" y="212.1" text-anchor="middle" font-size="23" font-weight="700" fill="#3056a1">p</text>
+<circle cx="322.0" cy="260.0" r="9" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="342" y="252.1" text-anchor="middle" font-size="23" font-weight="700" fill="#006d67">q</text>
+<path d="M245.00 222.00 L322.00 260.00" stroke="#9c410f" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 4" fill="none"/>
+<text x="216" y="147.7" text-anchor="middle" font-size="19" font-weight="650" fill="#3056a1">左带</text>
+<text x="344" y="147.7" text-anchor="middle" font-size="19" font-weight="650" fill="#006d67">右带</text>
+<path d="M512.00 108.00 L512.00 398.00" stroke="#c4d3df" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="657" y="128" width="132" height="264" rx="0" fill="#d2f2e9" stroke="#006d67" stroke-width="2"/>
+<path d="M723.00 128.00 L723.00 392.00" stroke="#006d67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M657.00 216.00 L789.00 216.00" stroke="#006d67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M657.00 304.00 L789.00 304.00" stroke="#006d67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="657" y="128" width="66" height="88" rx="0" fill="#ffead7" stroke="#9c410f" stroke-width="2"/>
+<path d="M657.00 128.00 L723.00 216.00" stroke="#9c410f" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="690" y="113.7" text-anchor="middle" font-size="19" font-weight="650" fill="#9c410f">d/2</text>
+<text x="612" y="177.7" text-anchor="middle" font-size="19" font-weight="650" fill="#9c410f">2d/3</text>
+<text x="903" y="182.3" text-anchor="middle" font-size="21" font-weight="700" fill="#132f46">宽 d，高 2d</text>
+<text x="903" y="232.3" text-anchor="middle" font-size="21" font-weight="600" fill="#456177">2 列 × 3 行</text>
+<text x="903" y="308.8" text-anchor="middle" font-size="25" font-weight="750" fill="#006d67">至多 6 点</text>
+</svg>

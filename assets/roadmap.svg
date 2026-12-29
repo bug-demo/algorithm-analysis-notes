@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 254" width="1040" height="254" role="img" aria-labelledby="title desc" font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title id="title">从算法分析到性能保证</title><desc id="desc">第一、二章分析复杂度，第三至五章设计算法，第六章建立图模型，第七、八章分析问题难度和解的质量。</desc>
+<rect x="0" y="0" width="1040" height="254" rx="17" fill="#102e43" stroke="none" stroke-width="1.5"/>
+<path d="M263.00 36.00 L263.00 218.00" stroke="#355469" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+<path d="M520.00 36.00 L520.00 218.00" stroke="#355469" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+<path d="M777.00 36.00 L777.00 218.00" stroke="#355469" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+<text x="135" y="41.3" text-anchor="middle" font-size="18" font-weight="650" fill="#a5e5d8">Ch 1 – 2</text>
+<text x="135" y="194.4" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">分析复杂度</text>
+<text x="135" y="227.9" text-anchor="middle" font-size="17" font-weight="500" fill="#c8dbe5">输入多一倍，成本怎么变？</text>
+<text x="392" y="41.3" text-anchor="middle" font-size="18" font-weight="650" fill="#a5e5d8">Ch 3 – 5</text>
+<text x="392" y="194.4" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">设计算法</text>
+<text x="392" y="227.9" text-anchor="middle" font-size="17" font-weight="500" fill="#c8dbe5">子问题的结果怎样复用？</text>
+<text x="649" y="41.3" text-anchor="middle" font-size="18" font-weight="650" fill="#a5e5d8">Ch 6</text>
+<text x="649" y="194.4" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">建立图模型</text>
+<text x="649" y="227.9" text-anchor="middle" font-size="17" font-weight="500" fill="#c8dbe5">路线最短，还是流量最大？</text>
+<text x="906" y="41.3" text-anchor="middle" font-size="18" font-weight="650" fill="#a5e5d8">Ch 7 – 8</text>
+<text x="906" y="194.4" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">判断难度与解的质量</text>
+<text x="906" y="227.9" text-anchor="middle" font-size="17" font-weight="500" fill="#c8dbe5">怎样给出可验证的保证？</text>
+<path d="M135.00 69.00 L86.00 105.00" stroke="#608299" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M135.00 69.00 L184.00 105.00" stroke="#608299" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<circle cx="135.0" cy="69.0" r="9" fill="#ffbc82" stroke="none" stroke-width="2"/>
+<path d="M86.00 105.00 L61.50 141.00" stroke="#608299" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M86.00 105.00 L110.50 141.00" stroke="#608299" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<circle cx="86.0" cy="105.0" r="9" fill="#d5eaf2" stroke="none" stroke-width="2"/>
+<path d="M184.00 105.00 L159.50 141.00" stroke="#608299" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M184.00 105.00 L208.50 141.00" stroke="#608299" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<circle cx="184.0" cy="105.0" r="9" fill="#d5eaf2" stroke="none" stroke-width="2"/>
+<circle cx="61.5" cy="141.0" r="9" fill="#78e6c6" stroke="none" stroke-width="2"/>
+<circle cx="110.5" cy="141.0" r="9" fill="#78e6c6" stroke="none" stroke-width="2"/>
+<circle cx="159.5" cy="141.0" r="9" fill="#78e6c6" stroke="none" stroke-width="2"/>
+<circle cx="208.5" cy="141.0" r="9" fill="#78e6c6" stroke="none" stroke-width="2"/>
+<rect x="320" y="62" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="345" y="62" width="20" height="18" rx="3" fill="#ffbc82" stroke="none" stroke-width="1.5"/>
+<rect x="370" y="62" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="395" y="62" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="62" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="445" y="62" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="320" y="85" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="345" y="85" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="370" y="85" width="20" height="18" rx="3" fill="#ffbc82" stroke="none" stroke-width="1.5"/>
+<rect x="395" y="85" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="85" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="445" y="85" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="320" y="108" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="345" y="108" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="370" y="108" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="395" y="108" width="20" height="18" rx="3" fill="#ffbc82" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="108" width="20" height="18" rx="3" fill="#78e6c6" stroke="none" stroke-width="1.5"/>
+<rect x="445" y="108" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="320" y="131" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="345" y="131" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="370" y="131" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="395" y="131" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="131" width="20" height="18" rx="3" fill="#26495d" stroke="none" stroke-width="1.5"/>
+<rect x="445" y="131" width="20" height="18" rx="3" fill="#ffbc82" stroke="none" stroke-width="1.5"/>
+<path d="M554.00 107.00 L614.00 70.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M554.00 107.00 L614.00 143.00" stroke="#78e6c6" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M614.00 70.00 L681.00 70.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M614.00 70.00 L614.00 143.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M681.00 70.00 L741.00 107.00" stroke="#78e6c6" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M614.00 143.00 L681.00 143.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M681.00 143.00 L741.00 107.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M681.00 70.00 L681.00 143.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M614.00 143.00 L681.00 70.00" stroke="#78e6c6" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="554.0" cy="107.0" r="10" fill="#ffbc82" stroke="none" stroke-width="2"/>
+<circle cx="614.0" cy="70.0" r="10" fill="#d5eaf2" stroke="none" stroke-width="2"/>
+<circle cx="681.0" cy="70.0" r="10" fill="#d5eaf2" stroke="none" stroke-width="2"/>
+<circle cx="614.0" cy="143.0" r="10" fill="#d5eaf2" stroke="none" stroke-width="2"/>
+<circle cx="681.0" cy="143.0" r="10" fill="#d5eaf2" stroke="none" stroke-width="2"/>
+<circle cx="741.0" cy="107.0" r="10" fill="#ffbc82" stroke="none" stroke-width="2"/>
+<path d="M822.00 140.00 L822.00 72.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M822.00 72.00 L875.00 72.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M875.00 72.00 L875.00 140.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M875.00 72.00 L928.00 72.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M875.00 140.00 L928.00 72.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M875.00 140.00 L928.00 140.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M928.00 72.00 L928.00 140.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M928.00 72.00 L983.00 140.00" stroke="#608299" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="822.0" cy="140.0" r="11" fill="#102e43" stroke="#d5eaf2" stroke-width="2.6"/>
+<circle cx="822.0" cy="72.0" r="11" fill="#78e6c6" stroke="#78e6c6" stroke-width="2.6"/>
+<circle cx="875.0" cy="72.0" r="11" fill="#102e43" stroke="#d5eaf2" stroke-width="2.6"/>
+<circle cx="875.0" cy="140.0" r="11" fill="#78e6c6" stroke="#78e6c6" stroke-width="2.6"/>
+<circle cx="928.0" cy="72.0" r="11" fill="#78e6c6" stroke="#78e6c6" stroke-width="2.6"/>
+<circle cx="928.0" cy="140.0" r="11" fill="#102e43" stroke="#d5eaf2" stroke-width="2.6"/>
+<circle cx="983.0" cy="140.0" r="11" fill="#102e43" stroke="#d5eaf2" stroke-width="2.6"/>
+</svg>

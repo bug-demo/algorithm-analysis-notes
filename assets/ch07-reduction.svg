@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 385" width="1040" height="385" role="img" aria-labelledby="title desc" font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title id="title">多项式归约  /  已知 A 难，想证明 B 也难</title><desc id="desc">若 B 有多项式时间判定算法，就能先变换、再调用它来判定 A。</desc>
+<rect x="0" y="0" width="1040" height="385" rx="18" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<rect x="30" y="28" width="7" height="30" rx="3" fill="#006d67" stroke="none" stroke-width="1.5"/>
+<text x="53" y="51.5" text-anchor="start" font-size="27" font-weight="700" fill="#132f46">多项式归约  /  已知 A 难，想证明 B 也难</text>
+<text x="1006" y="48.6" text-anchor="end" font-size="19" font-weight="700" fill="#006d67">CH 07</text>
+<path d="M32.00 78.00 L1008.00 78.00" stroke="#c4d3df" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<rect x="26" y="322" width="988" height="46" rx="9" fill="#e7eff5" stroke="none" stroke-width="1.5"/>
+<text x="520" y="352.4" text-anchor="middle" font-size="21" font-weight="550" fill="#132f46">若 B 有多项式时间判定算法，就能先变换、再调用它来判定 A。</text>
+<rect x="42" y="125" width="176" height="62" rx="8" fill="#e2ebfe" stroke="none" stroke-width="1.5"/>
+<text x="130.0" y="164.1" text-anchor="middle" font-size="23" font-weight="650" fill="#3056a1">A 的输入 x</text>
+<rect x="309" y="125" width="183" height="62" rx="8" fill="#edf2f6" stroke="none" stroke-width="1.5"/>
+<text x="400.5" y="164.1" text-anchor="middle" font-size="23" font-weight="650" fill="#132f46">构造 f(x)</text>
+<rect x="585" y="125" width="183" height="62" rx="8" fill="#006d67" stroke="none" stroke-width="1.5"/>
+<text x="676.5" y="164.1" text-anchor="middle" font-size="23" font-weight="650" fill="#ffffff">判定 B</text>
+<rect x="860" y="125" width="142" height="62" rx="8" fill="#d2f2e9" stroke="none" stroke-width="1.5"/>
+<text x="931.0" y="164.1" text-anchor="middle" font-size="23" font-weight="650" fill="#006d67">是 / 否</text>
+<path d="M228.00 156.00 L296.00 156.00" stroke="#456177" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M296.0,156.0l-12.0,-6.0l-0.0,12.0Z" fill="#456177"/>
+<path d="M503.00 156.00 L572.00 156.00" stroke="#456177" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M572.0,156.0l-12.0,-6.0l-0.0,12.0Z" fill="#456177"/>
+<path d="M778.00 156.00 L847.00 156.00" stroke="#456177" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M847.0,156.0l-12.0,-6.0l-0.0,12.0Z" fill="#456177"/>
+<text x="403" y="220.3" text-anchor="middle" font-size="18" font-weight="550" fill="#456177">计算耗时为多项式</text>
+<text x="679" y="220.3" text-anchor="middle" font-size="18" font-weight="550" fill="#456177">输入是 f(x)</text>
+<path d="M45.00 244.00 L993.00 244.00" stroke="#c4d3df" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="298" y="288.4" text-anchor="middle" font-size="21" font-weight="700" fill="#006d67">3-SAT  →  独立集  →  顶点覆盖  →  集合覆盖</text>
+<text x="790" y="288.4" text-anchor="middle" font-size="21" font-weight="700" fill="#3056a1">Hamilton 环  →  判定版 TSP</text>
+</svg>

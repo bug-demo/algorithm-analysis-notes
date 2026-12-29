@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 422" width="1040" height="422" role="img" aria-labelledby="title desc" font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title id="title">KMP  /  文本指针不退，模式改用更短前缀</title><desc id="desc">已匹配 ABA，最长相等真前后缀是 A。让同一个 B 改与模式下标 1 比较。</desc>
+<rect x="0" y="0" width="1040" height="422" rx="18" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<rect x="30" y="28" width="7" height="30" rx="3" fill="#006d67" stroke="none" stroke-width="1.5"/>
+<text x="53" y="51.5" text-anchor="start" font-size="27" font-weight="700" fill="#132f46">KMP  /  文本指针不退，模式改用更短前缀</text>
+<text x="1006" y="48.6" text-anchor="end" font-size="19" font-weight="700" fill="#006d67">CH 04</text>
+<path d="M32.00 78.00 L1008.00 78.00" stroke="#c4d3df" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<rect x="26" y="359" width="988" height="46" rx="9" fill="#e7eff5" stroke="none" stroke-width="1.5"/>
+<text x="520" y="389.4" text-anchor="middle" font-size="21" font-weight="550" fill="#132f46">已匹配 ABA，最长相等真前后缀是 A。让同一个 B 改与模式下标 1 比较。</text>
+<text x="286" y="118.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">0</text>
+<rect x="250" y="135" width="71" height="47" rx="8" fill="#edf2f6" stroke="none" stroke-width="1.5"/>
+<text x="285.5" y="166.9" text-anchor="middle" font-size="24" font-weight="650" fill="#132f46">A</text>
+<text x="366" y="118.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">1</text>
+<rect x="330" y="135" width="71" height="47" rx="8" fill="#edf2f6" stroke="none" stroke-width="1.5"/>
+<text x="365.5" y="166.9" text-anchor="middle" font-size="24" font-weight="650" fill="#132f46">B</text>
+<text x="446" y="118.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">2</text>
+<rect x="410" y="135" width="71" height="47" rx="8" fill="#edf2f6" stroke="none" stroke-width="1.5"/>
+<text x="445.5" y="166.9" text-anchor="middle" font-size="24" font-weight="650" fill="#132f46">D</text>
+<text x="526" y="118.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">3</text>
+<rect x="490" y="135" width="71" height="47" rx="8" fill="#edf2f6" stroke="none" stroke-width="1.5"/>
+<text x="525.5" y="166.9" text-anchor="middle" font-size="24" font-weight="650" fill="#132f46">A</text>
+<text x="606" y="118.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">4</text>
+<rect x="570" y="135" width="71" height="47" rx="8" fill="#edf2f6" stroke="none" stroke-width="1.5"/>
+<text x="605.5" y="166.9" text-anchor="middle" font-size="24" font-weight="650" fill="#132f46">B</text>
+<text x="686" y="118.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">5</text>
+<rect x="650" y="135" width="71" height="47" rx="8" fill="#edf2f6" stroke="none" stroke-width="1.5"/>
+<text x="685.5" y="166.9" text-anchor="middle" font-size="24" font-weight="650" fill="#132f46">A</text>
+<text x="766" y="118.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">6</text>
+<rect x="730" y="135" width="71" height="47" rx="8" fill="#ffead7" stroke="none" stroke-width="1.5"/>
+<text x="765.5" y="166.9" text-anchor="middle" font-size="24" font-weight="650" fill="#9c410f">B</text>
+<text x="846" y="118.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">7</text>
+<rect x="810" y="135" width="71" height="47" rx="8" fill="#edf2f6" stroke="none" stroke-width="1.5"/>
+<text x="845.5" y="166.9" text-anchor="middle" font-size="24" font-weight="650" fill="#132f46">A</text>
+<text x="926" y="118.3" text-anchor="middle" font-size="18" font-weight="600" fill="#456177">8</text>
+<rect x="890" y="135" width="71" height="47" rx="8" fill="#edf2f6" stroke="none" stroke-width="1.5"/>
+<text x="925.5" y="166.9" text-anchor="middle" font-size="24" font-weight="650" fill="#132f46">C</text>
+<text x="54" y="165.7" text-anchor="start" font-size="22" font-weight="650" fill="#132f46">文本 S</text>
+<text x="54" y="233.7" text-anchor="start" font-size="22" font-weight="650" fill="#132f46">失配前  j = 3</text>
+<text x="54" y="301.7" text-anchor="start" font-size="22" font-weight="650" fill="#132f46">回退后  j = 1</text>
+<rect x="490" y="202" width="71" height="47" rx="8" fill="#d2f2e9" stroke="none" stroke-width="1.5"/>
+<text x="525.5" y="233.9" text-anchor="middle" font-size="24" font-weight="650" fill="#006d67">A</text>
+<rect x="570" y="202" width="71" height="47" rx="8" fill="#d2f2e9" stroke="none" stroke-width="1.5"/>
+<text x="605.5" y="233.9" text-anchor="middle" font-size="24" font-weight="650" fill="#006d67">B</text>
+<rect x="650" y="202" width="71" height="47" rx="8" fill="#d2f2e9" stroke="none" stroke-width="1.5"/>
+<text x="685.5" y="233.9" text-anchor="middle" font-size="24" font-weight="650" fill="#006d67">A</text>
+<rect x="730" y="202" width="71" height="47" rx="8" fill="#ffead7" stroke="none" stroke-width="1.5"/>
+<text x="765.5" y="233.9" text-anchor="middle" font-size="24" font-weight="650" fill="#9c410f">C</text>
+<rect x="650" y="270" width="71" height="47" rx="8" fill="#d2f2e9" stroke="none" stroke-width="1.5"/>
+<text x="685.5" y="301.9" text-anchor="middle" font-size="24" font-weight="650" fill="#006d67">A</text>
+<rect x="730" y="270" width="71" height="47" rx="8" fill="#006d67" stroke="none" stroke-width="1.5"/>
+<text x="765.5" y="301.9" text-anchor="middle" font-size="24" font-weight="650" fill="#ffffff">B</text>
+<rect x="810" y="270" width="71" height="47" rx="8" fill="#e2ebfe" stroke="none" stroke-width="1.5"/>
+<text x="845.5" y="301.9" text-anchor="middle" font-size="24" font-weight="650" fill="#3056a1">A</text>
+<rect x="890" y="270" width="71" height="47" rx="8" fill="#e2ebfe" stroke="none" stroke-width="1.5"/>
+<text x="925.5" y="301.9" text-anchor="middle" font-size="24" font-weight="650" fill="#3056a1">C</text>
+<rect x="727" y="127" width="78" height="200" rx="10" fill="none" stroke="#9c410f" stroke-width="2.7"/>
+<path d="M526.00 295.00 L633.00 295.00" stroke="#456177" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M633.0,295.0l-12.0,-6.0l-0.0,12.0Z" fill="#456177"/>
+<text x="436" y="302.0" text-anchor="middle" font-size="20" font-weight="600" fill="#456177">右移 2 格</text>
+</svg>

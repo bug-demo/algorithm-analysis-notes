@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 413" width="1040" height="413" role="img" aria-labelledby="title desc" font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title id="title">顶点覆盖  /  同一张图，两种覆盖方案</title><desc id="desc">匹配中的 3 条边互不共端点，任何覆盖至少需要 3 个点，左图恰好用了最优值的两倍。</desc>
+<rect x="0" y="0" width="1040" height="413" rx="18" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<rect x="30" y="28" width="7" height="30" rx="3" fill="#006d67" stroke="none" stroke-width="1.5"/>
+<text x="53" y="51.5" text-anchor="start" font-size="27" font-weight="700" fill="#132f46">顶点覆盖  /  同一张图，两种覆盖方案</text>
+<text x="1006" y="48.6" text-anchor="end" font-size="19" font-weight="700" fill="#006d67">CH 08</text>
+<path d="M32.00 78.00 L1008.00 78.00" stroke="#c4d3df" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<rect x="26" y="350" width="988" height="46" rx="9" fill="#e7eff5" stroke="none" stroke-width="1.5"/>
+<text x="520" y="380.4" text-anchor="middle" font-size="21" font-weight="550" fill="#132f46">匹配中的 3 条边互不共端点，任何覆盖至少需要 3 个点，左图恰好用了最优值的两倍。</text>
+<text x="264" y="120.3" text-anchor="middle" font-size="21" font-weight="650" fill="#132f46">取匹配边的两端  /  6 个点</text>
+<path d="M80.00 269.00 L80.00 204.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M103.00 180.00 L181.00 180.00" stroke="#9c410f" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M228.00 180.00 L305.00 180.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M205.00 203.00 L205.00 268.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M311.93 195.42 L222.81 275.91" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M329.00 203.00 L329.00 268.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M228.00 292.00 L305.00 292.00" stroke="#9c410f" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M345.81 195.69 L431.45 275.62" stroke="#9c410f" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="80.0" cy="292.0" r="24" fill="#e2ebfe" stroke="none" stroke-width="2"/>
+<text x="80" y="300.1" text-anchor="middle" font-size="23" font-weight="700" fill="#132f46">a</text>
+<circle cx="80.0" cy="180.0" r="24" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="80" y="188.1" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">b</text>
+<circle cx="205.0" cy="180.0" r="24" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="205" y="188.1" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">c</text>
+<circle cx="329.0" cy="180.0" r="24" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="329" y="188.1" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">d</text>
+<circle cx="205.0" cy="292.0" r="24" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="205" y="300.1" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">e</text>
+<circle cx="329.0" cy="292.0" r="24" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="329" y="300.1" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">f</text>
+<circle cx="449.0" cy="292.0" r="24" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="449" y="300.1" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">g</text>
+<text x="769" y="120.3" text-anchor="middle" font-size="21" font-weight="650" fill="#132f46">最优覆盖  /  3 个点</text>
+<path d="M585.00 269.00 L585.00 204.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M608.00 180.00 L686.00 180.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M733.00 180.00 L810.00 180.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M710.00 203.00 L710.00 268.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M816.93 195.42 L727.81 275.91" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M834.00 203.00 L834.00 268.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M733.00 292.00 L810.00 292.00" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M850.81 195.69 L936.45 275.62" stroke="#456177" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<circle cx="585.0" cy="292.0" r="24" fill="#e2ebfe" stroke="none" stroke-width="2"/>
+<text x="585" y="300.1" text-anchor="middle" font-size="23" font-weight="700" fill="#132f46">a</text>
+<circle cx="585.0" cy="180.0" r="24" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="585" y="188.1" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">b</text>
+<circle cx="710.0" cy="180.0" r="24" fill="#e2ebfe" stroke="none" stroke-width="2"/>
+<text x="710" y="188.1" text-anchor="middle" font-size="23" font-weight="700" fill="#132f46">c</text>
+<circle cx="834.0" cy="180.0" r="24" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="834" y="188.1" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">d</text>
+<circle cx="710.0" cy="292.0" r="24" fill="#006d67" stroke="none" stroke-width="2"/>
+<text x="710" y="300.1" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">e</text>
+<circle cx="834.0" cy="292.0" r="24" fill="#e2ebfe" stroke="none" stroke-width="2"/>
+<text x="834" y="300.1" text-anchor="middle" font-size="23" font-weight="700" fill="#132f46">f</text>
+<circle cx="954.0" cy="292.0" r="24" fill="#e2ebfe" stroke="none" stroke-width="2"/>
+<text x="954" y="300.1" text-anchor="middle" font-size="23" font-weight="700" fill="#132f46">g</text>
+<path d="M514.00 103.00 L514.00 319.00" stroke="#c4d3df" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

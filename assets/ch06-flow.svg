@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 691" width="1040" height="691" role="img" aria-labelledby="title desc" font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title id="title">最大流  /  走反向残留边，重新安排已有流量</title><desc id="desc">最终从源点仍可到达 1、2、3。跨割边 2 → 4 和 3 → 5 已满，容量合计 7。</desc>
+<rect x="0" y="0" width="1040" height="691" rx="18" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<rect x="30" y="28" width="7" height="30" rx="3" fill="#006d67" stroke="none" stroke-width="1.5"/>
+<text x="53" y="51.5" text-anchor="start" font-size="27" font-weight="700" fill="#132f46">最大流  /  走反向残留边，重新安排已有流量</text>
+<text x="1006" y="48.6" text-anchor="end" font-size="19" font-weight="700" fill="#006d67">CH 06</text>
+<path d="M32.00 78.00 L1008.00 78.00" stroke="#c4d3df" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<rect x="26" y="628" width="988" height="46" rx="9" fill="#e7eff5" stroke="none" stroke-width="1.5"/>
+<text x="520" y="658.4" text-anchor="middle" font-size="21" font-weight="550" fill="#132f46">最终从源点仍可到达 1、2、3。跨割边 2 → 4 和 3 → 5 已满，容量合计 7。</text>
+<text x="262" y="121.3" text-anchor="middle" font-size="21" font-weight="700" fill="#132f46">第 1 轮   /   流量 4</text>
+<path d="M86.07 229.98 L203.02 177.43" stroke="#006d67" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M203.0,177.4l-13.4,-0.6l4.9,10.9Z" fill="#006d67"/>
+<rect x="113.0" y="178.5" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="200.8" text-anchor="middle" font-size="21" font-weight="700" fill="#006d67">4/4</text>
+<path d="M86.11 247.91 L202.97 299.68" stroke="#456177" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M203.0,299.7l-8.5,-10.3l-4.9,11.0Z" fill="#456177"/>
+<rect x="113.0" y="270.0" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="292.4" text-anchor="middle" font-size="21" font-weight="700" fill="#456177">0/6</text>
+<path d="M224.00 190.00 L224.00 286.00" stroke="#006d67" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M224.0,286.0l6.0,-12.0l-12.0,0.0Z" fill="#006d67"/>
+<rect x="215.0" y="223.5" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="242.0" y="245.8" text-anchor="middle" font-size="21" font-weight="700" fill="#006d67">4/4</text>
+<path d="M246.00 168.00 L383.00 168.00" stroke="#456177" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M383.0,168.0l-12.0,-6.0l-0.0,12.0Z" fill="#456177"/>
+<rect x="288.0" y="141.0" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="315.0" y="163.3" text-anchor="middle" font-size="21" font-weight="700" fill="#456177">0/3</text>
+<path d="M246.00 309.00 L403.00 309.00" stroke="#006d67" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M403.0,309.0l-12.0,-6.0l-0.0,12.0Z" fill="#006d67"/>
+<rect x="298.0" y="306.0" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="325.0" y="328.4" text-anchor="middle" font-size="21" font-weight="700" fill="#006d67">4/4</text>
+<path d="M409.09 189.78 L422.77 286.23" stroke="#456177" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M422.8,286.2l4.3,-12.7l-11.9,1.7Z" fill="#456177"/>
+<rect x="408.0" y="221.5" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="435.0" y="243.8" text-anchor="middle" font-size="21" font-weight="700" fill="#456177">0/5</text>
+<circle cx="66.0" cy="239.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="66" y="246.3" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">1</text>
+<circle cx="224.0" cy="168.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="224" y="175.3" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">2</text>
+<circle cx="224.0" cy="309.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="224" y="316.4" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">3</text>
+<circle cx="406.0" cy="168.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="406" y="175.3" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">4</text>
+<circle cx="426.0" cy="309.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="426" y="316.4" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">5</text>
+<text x="262" y="373.6" text-anchor="middle" font-size="19" font-weight="600" fill="#456177">原边标注流量 / 容量</text>
+<text x="775" y="121.3" text-anchor="middle" font-size="21" font-weight="700" fill="#132f46">第 2 轮   /   额外增加 3</text>
+<path d="M599.11 247.91 L715.97 299.68" stroke="#3056a1" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M716.0,299.7l-8.5,-10.3l-4.9,11.0Z" fill="#3056a1"/>
+<rect x="640.0" y="270.0" width="26" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="653.0" y="292.4" text-anchor="middle" font-size="21" font-weight="700" fill="#3056a1">6</text>
+<path d="M737.00 287.00 L737.00 191.00" stroke="#9c410f" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 4" fill="none"/>
+<path d="M737.0,191.0l-6.0,12.0l12.0,0.0Z" fill="#9c410f"/>
+<rect x="742.0" y="223.5" width="26" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="755.0" y="245.8" text-anchor="middle" font-size="21" font-weight="700" fill="#9c410f">4</text>
+<path d="M759.00 168.00 L896.00 168.00" stroke="#3056a1" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M896.0,168.0l-12.0,-6.0l-0.0,12.0Z" fill="#3056a1"/>
+<rect x="815.0" y="141.0" width="26" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="828.0" y="163.3" text-anchor="middle" font-size="21" font-weight="700" fill="#3056a1">3</text>
+<path d="M922.09 189.78 L935.77 286.23" stroke="#3056a1" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M935.8,286.2l4.3,-12.7l-11.9,1.7Z" fill="#3056a1"/>
+<rect x="935.0" y="221.5" width="26" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="948.0" y="243.8" text-anchor="middle" font-size="21" font-weight="700" fill="#3056a1">5</text>
+<circle cx="579.0" cy="239.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="579" y="246.3" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">1</text>
+<circle cx="737.0" cy="168.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="737" y="175.3" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">2</text>
+<circle cx="737.0" cy="309.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="737" y="316.4" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">3</text>
+<circle cx="919.0" cy="168.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="919" y="175.3" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">4</text>
+<circle cx="939.0" cy="309.0" r="22" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="939" y="316.4" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">5</text>
+<text x="775" y="373.6" text-anchor="middle" font-size="19" font-weight="600" fill="#456177">标注残量，3 → 2 是反向边</text>
+<path d="M516.00 99.00 L516.00 373.00" stroke="#c4d3df" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M38.00 391.00 L1002.00 391.00" stroke="#c4d3df" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<rect x="54" y="412" width="553" height="190" rx="15" fill="#e0edf7" stroke="none" stroke-width="1.5"/>
+<rect x="621" y="412" width="366" height="190" rx="15" fill="#d2f2e9" stroke="none" stroke-width="1.5"/>
+<text x="81" y="446.1" text-anchor="start" font-size="23" font-weight="700" fill="#3056a1">S</text>
+<text x="958" y="446.1" text-anchor="end" font-size="23" font-weight="700" fill="#006d67">T</text>
+<path d="M197.49 499.39 L404.54 452.83" stroke="#456177" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<path d="M404.5,452.8l-13.0,-3.2l2.6,11.7Z" fill="#456177"/>
+<rect x="274.5" y="454.0" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="301.5" y="476.4" text-anchor="middle" font-size="21" font-weight="700" fill="#456177">4/4</text>
+<path d="M197.36 509.15 L404.67 561.60" stroke="#456177" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<path d="M404.7,561.6l-10.2,-8.8l-2.9,11.6Z" fill="#456177"/>
+<rect x="274.5" y="528.5" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="301.5" y="550.9" text-anchor="middle" font-size="21" font-weight="700" fill="#456177">3/6</text>
+<path d="M426.00 469.00 L426.00 545.00" stroke="#456177" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<path d="M426.0,545.0l6.0,-12.0l-12.0,0.0Z" fill="#456177"/>
+<rect x="419.0" y="492.5" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="446.0" y="514.9" text-anchor="middle" font-size="21" font-weight="700" fill="#456177">1/4</text>
+<path d="M447.00 448.00 L782.00 448.00" stroke="#006d67" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M782.0,448.0l-12.0,-6.0l-0.0,12.0Z" fill="#006d67"/>
+<rect x="588.0" y="433.0" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="615.0" y="455.4" text-anchor="middle" font-size="21" font-weight="700" fill="#006d67">3/3</text>
+<path d="M447.00 567.00 L782.00 567.00" stroke="#006d67" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M782.0,567.0l-12.0,-6.0l-0.0,12.0Z" fill="#006d67"/>
+<rect x="588.0" y="552.0" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="615.0" y="574.4" text-anchor="middle" font-size="21" font-weight="700" fill="#006d67">4/4</text>
+<path d="M804.00 469.00 L804.00 545.00" stroke="#456177" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<path d="M804.0,545.0l6.0,-12.0l-12.0,0.0Z" fill="#456177"/>
+<rect x="800.0" y="492.5" width="54" height="30" rx="4" fill="#f8fbfd" stroke="none" stroke-width="1.5"/>
+<text x="827.0" y="514.9" text-anchor="middle" font-size="21" font-weight="700" fill="#456177">3/5</text>
+<circle cx="177.0" cy="504.0" r="21" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="177" y="511.0" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">1</text>
+<circle cx="426.0" cy="448.0" r="21" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="426" y="455.0" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">2</text>
+<circle cx="426.0" cy="567.0" r="21" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="426" y="574.0" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">3</text>
+<circle cx="804.0" cy="448.0" r="21" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="804" y="455.0" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">4</text>
+<circle cx="804.0" cy="567.0" r="21" fill="#132f46" stroke="none" stroke-width="2"/>
+<text x="804" y="574.0" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">5</text>
+<text x="615" y="513.4" text-anchor="middle" font-size="21" font-weight="700" fill="#132f46">割容量 7</text>
+</svg>
